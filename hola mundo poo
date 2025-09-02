@@ -1,0 +1,13 @@
+# Definimos una clase llamada Saludo
+class Saludo:
+    def __init__(self, mensaje):
+        self.mensaje = mensaje  # Atributo de instancia
+
+    def decir_hola(self):
+        print(self.mensaje)  # Método que imprime el mensaje
+
+# Creamos una instancia (objeto) de la clase Saludo
+mi_saludo = Saludo("Hola Mundo")
+
+# Llamamos al método del objeto
+mi_saludo.decir_hola()
